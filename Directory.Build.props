@@ -1,0 +1,15 @@
+<Project>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+
+    <!-- O ambiente de desenvolvimento pode ter apenas o runtime .NET mais novo instalado.
+         Roll-forward permite executar os binários net8.0 sobre um runtime de major superior. -->
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/AntiFraud.Api/AntiFraud.Api.csproj" />
+    <Project Path="src/AntiFraud.Application/AntiFraud.Application.csproj" />
+    <Project Path="src/AntiFraud.Domain/AntiFraud.Domain.csproj" />
+    <Project Path="src/AntiFraud.Infrastructure/AntiFraud.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/AntiFraud.IntegrationTests/AntiFraud.IntegrationTests.csproj" />
+    <Project Path="tests/AntiFraud.UnitTests/AntiFraud.UnitTests.csproj" />
+  </Folder>
+</Solution>
